@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
@@ -8,7 +8,7 @@
       "name": "玩偶 | 木偶",
       "type": 3,
       "api": "csp_WoggSea",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\":[\"https://333.333291.xyz/\",\"https://www.muou.asia\",\"https://666.666291.xyz\",\"https://123.666291.xyz\"],\"threads\":8}"
@@ -18,7 +18,7 @@
       "name": "玩偶 | 饭",
       "type": 3,
       "api": "csp_WoggFan",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\":[\"https://woggpan.888484.xyz\",\"https://woggpan.xxooo.cf\",\"https://wogg.333232.xyz\",\"https://wogg4k.333232.xyz\"],\"threads\":8}"
@@ -28,7 +28,7 @@
       "name": "玩偶 | 花卷",
       "type": 3,
       "api": "csp_WoggHuaJuan",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\": [\"https://www.hjzhencai.top/\"], \"threads\": 8}"
@@ -38,7 +38,7 @@
       "name": "玩偶 | 讴歌",
       "type": 3,
       "api": "csp_WoggOuGe",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\": \"https://woog.nxog.eu.org/\", \"threads\": 8}"
@@ -48,7 +48,7 @@
       "name": "玩偶 | 虎斑2",
       "type": 3,
       "api": "csp_WoggHuBan2",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\": \"http://xsayang.fun:12512\", \"threads\": 8}"
@@ -58,7 +58,7 @@
       "name": "配置中心",
       "type": 3,
       "api": "csp_WoggCfg",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v31.jar;md5;778cde6f763710c0f1021b52e53d97ac",
       "searchable": 0,
       "changeable": 0,
       "ext": "{\"port\":9979}"
