@@ -34,26 +34,6 @@
       "ext": "{\"siteUrl\": [\"https://www.hjzhencai.top/\"], \"threads\": 8}"
     },
     {
-      "key": "玩偶 | 多多",
-      "name": "玩偶 | 多多",
-      "type": 3,
-      "api": "csp_WoggDuoDuo",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": "{\"siteUrl\": [\"https://yydsys.de5.net\", \"https://tv.214521.xyz\"], \"threads\": 8}"
-    },
-    {
-      "key": "玩偶 | 蜡笔",
-      "name": "玩偶 | 蜡笔",
-      "type": 3,
-      "api": "csp_WoggLaBi",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v30.jar;md5;0618476395c49b1b10a365e877c24167",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": "{\"siteUrl\": \"http://www.labi88.sbs/\", \"threads\": 8}"
-    },
-    {
       "key": "玩偶 | 讴歌",
       "name": "玩偶 | 讴歌",
       "type": 3,
