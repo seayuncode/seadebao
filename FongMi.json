@@ -5,21 +5,12 @@
   "sites": [
     {
       "key": "douban_home",
-      "name": "豆瓣|首页",
+      "name": "豆瓣|sea",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
       "changeable": 0,
       "filterable": 1
-    },
-    {
-      "key": "玩偶gg",
-      "name": "玩偶|4K",
-      "type": 3,
-      "api": "csp_WoggFan",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": "{\"siteUrl\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\"], \"threads\": 8}"
     },
     {
       "key": "WoggCfg",
@@ -29,6 +20,15 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "{\"port\":9979}"
+    },
+    {
+      "key": "玩偶gg",
+      "name": "玩偶|4K",
+      "type": 3,
+      "api": "csp_WoggFan",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": "{\"siteUrl\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\"], \"threads\": 8}"
     },
     {
       "key": "玩偶 | 木偶",
