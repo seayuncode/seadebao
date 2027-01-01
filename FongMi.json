@@ -1,8 +1,17 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v36.jar;md5;422089948245076e5bf9a614bc52006d",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v37.jar;md5;4363209219c728dcd6e69763f23d1d91",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
+    {
+      "key": "douban_home",
+      "name": "豆瓣|首页",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "changeable": 0,
+      "filterable": 1
+    },
     {
       "key": "玩偶gg",
       "name": "玩偶|4K",
