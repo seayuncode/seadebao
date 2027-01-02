@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v43.jar;md5;d4fce7819e6c3d21c2e49e06c54523c9",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v44.jar;md5;a9cc24ac9e0c1f94792a29cdf85badad",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
@@ -65,6 +65,16 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\": \"http://xsayang.fun:12512\", \"threads\": 8}"
+    },
+    {
+      "key": "红果短剧",
+      "name": "红果|短剧",
+      "type": 3,
+      "api": "csp_WoggHongGuo",
+      "searchable": 1,
+      "changeable": 0,
+      "filterable": 1,
+      "ext": "{\"baseUrl\": \"https://hongguoduanju.com\"}"
     }
   ],
   "rules": []
