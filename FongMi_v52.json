@@ -1,0 +1,127 @@
+{
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v52.jar;md5;509e0301bbc6ccf008040f2f7468f292",
+  "wallpaper": "https://bing.img.run/rand.php",
+  "lives": [],
+  "sites": [
+    {
+      "key": "douban_home",
+      "name": "豆瓣|sea",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "changeable": 0,
+      "filterable": 1,
+      "ext": {
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "WoggCfg",
+      "name": "配置中心",
+      "type": 3,
+      "api": "csp_WoggCfg",
+      "searchable": 0,
+      "changeable": 0,
+      "ext": {
+        "port": 9979
+      }
+    },
+    {
+      "key": "玩偶gg",
+      "name": "玩偶|4K",
+      "type": 3,
+      "api": "csp_WoggFan",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "siteUrl": [
+          "https://woggpan.888484.xyz",
+          "https://www.wogg.net"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "玩偶 | 木偶",
+      "name": "木偶|4K",
+      "type": 3,
+      "api": "csp_WoggSea",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "siteUrl": [
+          "https://333.333291.xyz/",
+          "https://666.666291.xyz",
+          "https://123.666291.xyz"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "玩偶 | 花卷",
+      "name": "花卷|4K",
+      "type": 3,
+      "api": "csp_WoggHuaJuan",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "siteUrl": [
+          "https://www.hjzhencai.top/"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "玩偶 | 讴歌",
+      "name": "讴歌|4K",
+      "type": 3,
+      "api": "csp_WoggOuGe",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "siteUrl": "https://woog.nxog.eu.org/",
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "玩偶虎斑2",
+      "name": "虎斑|4K",
+      "type": 3,
+      "api": "csp_WoggHuBan2",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "siteUrl": "http://xsayang.fun:12512",
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "红果短剧",
+      "name": "红果|短剧",
+      "type": 3,
+      "api": "csp_WoggHongGuo",
+      "searchable": 1,
+      "changeable": 0,
+      "filterable": 1,
+      "ext": {
+        "baseUrl": "https://hongguoduanju.com",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    }
+  ],
+  "rules": [],
+  "danmaku": "https://dm.211.li/nonay?name={name}&episode={episode}",
+  "danmu_api": "https://dm.211.li/nonay"
+}
