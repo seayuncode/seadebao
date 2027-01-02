@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v50.jar;md5;90484d92473d5be4ea44daf5481f8f92",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadebao/main/spider_v51.jar;md5;1867d6ff3b5c76695f49f01d1717fff1",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
@@ -11,7 +11,10 @@
       "searchable": 0,
       "changeable": 0,
       "filterable": 1,
-      "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "WoggCfg",
@@ -20,7 +23,9 @@
       "api": "csp_WoggCfg",
       "searchable": 0,
       "changeable": 0,
-      "ext": "{\"port\":9979}"
+      "ext": {
+        "port": 9979
+      }
     },
     {
       "key": "玩偶gg",
@@ -29,7 +34,15 @@
       "api": "csp_WoggFan",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"siteUrl\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\"], \"threads\": 8, \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "siteUrl": [
+          "https://woggpan.888484.xyz",
+          "https://www.wogg.net"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "玩偶 | 木偶",
@@ -38,7 +51,16 @@
       "api": "csp_WoggSea",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"siteUrl\": [\"https://333.333291.xyz/\", \"https://666.666291.xyz\", \"https://123.666291.xyz\"], \"threads\": 8, \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "siteUrl": [
+          "https://333.333291.xyz/",
+          "https://666.666291.xyz",
+          "https://123.666291.xyz"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "玩偶 | 花卷",
@@ -47,7 +69,14 @@
       "api": "csp_WoggHuaJuan",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"siteUrl\": [\"https://www.hjzhencai.top/\"], \"threads\": 8, \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "siteUrl": [
+          "https://www.hjzhencai.top/"
+        ],
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "玩偶 | 讴歌",
@@ -56,7 +85,12 @@
       "api": "csp_WoggOuGe",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"siteUrl\": \"https://woog.nxog.eu.org/\", \"threads\": 8, \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "siteUrl": "https://woog.nxog.eu.org/",
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "玩偶虎斑2",
@@ -65,7 +99,12 @@
       "api": "csp_WoggHuBan2",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"siteUrl\": \"http://xsayang.fun:12512\", \"threads\": 8, \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "siteUrl": "http://xsayang.fun:12512",
+        "threads": 8,
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     },
     {
       "key": "红果短剧",
@@ -75,9 +114,14 @@
       "searchable": 1,
       "changeable": 0,
       "filterable": 1,
-      "ext": "{\"baseUrl\": \"https://hongguoduanju.com\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+      "ext": {
+        "baseUrl": "https://hongguoduanju.com",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
     }
   ],
   "rules": [],
-  "danmaku": "https://dm.211.li/nonay?name={name}&episode={episode}"
+  "danmaku": "https://dm.211.li/nonay?name={name}&episode={episode}",
+  "danmu_api": "https://dm.211.li/nonay"
 }
